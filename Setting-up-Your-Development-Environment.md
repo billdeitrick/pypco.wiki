@@ -28,6 +28,7 @@ PyPCO's unit tests will look for a few different environment variables run tests
 PyPCO utilizes the vcrpy and vcr_unittest libraries to automatically mock HTTP requests to the PCO API. This means that, unless you're adding functionality that requires new test calls out to the PCO API, you may not need to actually send requests to the PCO API to test your code. However, there is a good chance that you will need to do so. Set the following environment variables with your PCO App ID and PCO Secret, and the PyPCO test will automatically find and use your API credentials. Usually, the easiest way to set these up is a dotfile in the project root; the project's gitignore will ignore any .env files in the project root.
 
 PCO_APP_ID
+
 PCO_SECRET
 
 You will still be able to run existing unit tests if you don't set these environment variables. PyPCO's tests will fail gracefully in the event they're not found.
