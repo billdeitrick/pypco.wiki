@@ -1,3 +1,3 @@
-Welcome to the PyPCO wiki!
+Welcome to the pypco wiki!
 
-If you're just starting out, please take a look at the [Quick Start Guide](https://github.com/billdeitrick/pypco/wiki/Quick-Start-Guide).
+The wiki provides resources for anyone looking to contribute to pypco. User docs are coming soon.
