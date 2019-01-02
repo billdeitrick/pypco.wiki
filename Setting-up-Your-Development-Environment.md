@@ -19,7 +19,7 @@ python
 ```
 6. Chances are, you'll be using some IDE or development-oriented text editor for your work on PyPCO. If applicable, be sure you've instructed your editor to use the python binary in the virtualenv you created above. This will ensure all dependencies can be found, and that you'll be able to take advantage of your editor's code completion, linting, and debugging features. At this point, you've done the bare minimum needed to start hacking away at PyPCO. Please see the below recommendations for utilizing existing unit tests and adding your own for new code.
 
-## Environment Variables for Unit Tests
+## Environment Variables for Unit Tests and Builds
 
 PyPCO's unit tests will look for a few different environment variables run tests against the PCO API and set up logging.
 
