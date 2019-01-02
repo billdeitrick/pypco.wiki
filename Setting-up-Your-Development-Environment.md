@@ -19,7 +19,7 @@ python
 ```
 6. Chances are, you'll be using some IDE or development-oriented text editor for your work on PyPCO. If applicable, be sure you've instructed your editor to use the python binary in the virtualenv you created above. This will ensure all dependencies can be found, and that you'll be able to take advantage of your editor's code completion, linting, and debugging features. At this point, you've done the bare minimum needed to start hacking away at PyPCO. Please see the below recommendations for utilizing existing unit tests and adding your own for new code.
 
-## Unit Tests
+## Environment Variables for Unit Tests
 
 PyPCO's unit tests will look for a few different environment variables run tests against the PCO API and set up logging.
 
@@ -39,3 +39,6 @@ One note regarding security: if you add new unit tests making calls to PCO, any 
 
 PyPCO strives to maintain robust logging utilizing the standard Python logging library. This means that you can easily configure PyPCO to log to any facilities supported by the logging library. The PyPCO unit tests are configured to output debug logs to the path at the environment variable "PYPCO_LOG_DIR". A simple solution is to configure these logs to be written to a "logs" folder in the root of your pypco clone directory; PyPCO's gitignore is set to ignore this "logs" directory.
 
+### Tox
+
+By default, Tox will run builds for all supported Python versions plus another build to submit results to Codecov. There's usually no reason to run the Codecov build when testing on the local machine (uploads to Codecove will fail anyway). So, set an environment variable "TOXENV={py36,37}". This will only run the builds for Python 3.6 and 3.7 without submitting to Codecove. Of course, it may be desirable to add more Python versions here should pypco support more Python versions in the future. 
