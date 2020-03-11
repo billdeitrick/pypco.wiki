@@ -1,4 +1,4 @@
-1. Ensure version information has been updated in pypco/__init__.py and setup.py
+1. Ensure version information has been updated in pypco/__init__.py, setup.py, and docs/source/conf.py
 1. Ensure the changelog is up to date for the release. Everything in the [Unreleased] section should now be under the heading for the current release.
 1. Push changes up to GitHub, and wait for the results of the Travis build. Move ahead once Travis build has completed successfully.
 1. Build files to be uploaded using `python setup.py sdist bdist_wheel`
